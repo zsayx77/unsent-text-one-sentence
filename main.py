@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "Hey, I found your hoodie wedged behind my dryer in March and wore it "
-    "to buy groceries like that was normal, which is exactly why I never "
+    "Hey, I found your hoodie wedged behind my dryer last March and wore "
+    "it to buy milk like that was normal, which is exactly why I never "
     "texted you about it."
 )
 
